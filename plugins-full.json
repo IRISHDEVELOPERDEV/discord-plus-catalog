@@ -1005,12 +1005,12 @@
       "icon": "ic_lock",
       "original": "raw.githubusercontent.com/IRISHDEVELOPERDEV/discord-plus-catalog/main/hidden-channel-locks/"
     },
-    "hash": "307499af8bf68fa8724a6e85691c0350b665418d1ae607c58634fd273d5c486a",
+    "hash": "e603ee5eea9d257986d2e83453d8631e74d9ffa426b6067b3b830323c01ed049",
     "discordPlus": {
       "source": "https://github.com/IRISHDEVELOPERDEV/discord-plus-catalog/tree/main/hidden-channel-locks",
-      "updated": "2026-11-18",
-      "checked": "2026-11-18",
-      "checks": "Original MIT 1.1.0: additive list hooks with self-check; local fixture tests pass; rolled out to phone at user request (not pre-verified on device).",
+      "updated": "2026-12-11",
+      "checked": "2026-12-11",
+      "checks": "Original MIT 1.1.2: 1.1.1 minus its runtime Settings section (fix for unresponsive Revenge settings); local fixture tests pass; not phone-tested.",
       "installUrl": "https://raw.githubusercontent.com/IRISHDEVELOPERDEV/discord-plus-catalog/main/hidden-channel-locks/",
       "license": "MIT",
       "category": "Privacy & Info",

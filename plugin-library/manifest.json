@@ -7,7 +7,8 @@
     }
   ],
   "main": "index.js",
-  "hash": "cda4ee3d07a89dd6f84043b5384c4e19a2eabd4a24e955da49c799b3f0c16364",
+  "version": "3.1.0",
+  "hash": "ffa40b1b69faf69483ec47f240019926488b223e5b0b38dad712eb2785e5aca3",
   "vendetta": {
     "icon": "ic_grid_24px"
   }

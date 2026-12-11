@@ -1,4 +1,4 @@
-(()=>{ /* HiddenChannelLocks 1.1.1 - MIT. Original implementation. */
+(()=>{ /* HiddenChannelLocks 1.1.2 - MIT. Original implementation. */
 /* Original MIT implementation. Additive only: never mutates, drops or replaces Discord data or list models. */
 function createHiddenChannelLocksCore() {
     const TYPE = {0:'text',2:'voice',4:'category',5:'announcement',13:'stage',14:'directory',15:'forum',16:'media',17:'lobby'};
@@ -78,7 +78,7 @@ function createHiddenChannelLocksCore() {
 const C=createHiddenChannelLocksCore();
 const V=vendetta, {React:R,ReactNative:N}=V.metro.common;
 const storage=V.plugin.storage;
-const VERSION='1.1.1';
+const VERSION='1.1.2';
 const CANNOT_SHOW=1, SHOW=4; // verified enum values in Discord 354.12
 const diag={version:VERSION,showHidden:null,active:false,tripped:null,modules:{},added:0,checks:0,events:[]};
 const unpatch=[],timers=[];let alive=false,voiceSafe=false,S={},installed=false;
@@ -261,7 +261,7 @@ return {
     onLoad(){alive=true;try{storage.showHidden??=true;}catch{}log('load','Discord 354.12 / classic Revenge');
         try{installHooks();}catch(e){log('load-error',e?.message||e);}
         for(const ms of [1500,5000,12000])timers.push(setTimeout(()=>{try{if(alive&&!diag.active)installHooks();}catch{}},ms));
-        try{const undo=globalThis.bunny?.ui?.settings?.registerSection?.({name:'Discord+ · channel locks',items:[{key:'HIDDEN_CHANNEL_LOCKS',title:()=> 'Hidden channel locks',render:async()=>({default:Settings})}]});if(undo)unpatch.push(undo);}catch(e){log('settings-link-fallback',e?.message||e);}
+        // 1.1.2: no registerSection (runtime settings-row changes broke Revenge settings). Use Revenge → Plugins → HiddenChannelLocks gear.
     },
     onUnload(){alive=false;timers.splice(0).forEach(clearTimeout);teardown();try{refresh();}catch{}log('unloaded');},
     settings:Settings
