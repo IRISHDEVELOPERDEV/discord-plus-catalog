@@ -2166,6 +2166,31 @@
     }
   },
   {
+    "name": "Silent Typing",
+    "description": "Hides your typing indicator so other people never see \"…is typing\". Settings switch \"Hide typing indicator\" (on by default).",
+    "authors": [
+      {
+        "name": "Discord+ Personal Build"
+      }
+    ],
+    "main": "index.js",
+    "vendetta": {
+      "icon": "ic_message_edit",
+      "original": "raw.githubusercontent.com/IRISHDEVELOPERDEV/discord-plus-catalog/main/silent-typing/"
+    },
+    "hash": "dccce23d3a2dca15c304c2b430e1fa87de73d967330c4a722758b920fb823c94",
+    "discordPlus": {
+      "source": "https://github.com/IRISHDEVELOPERDEV/discord-plus-catalog/tree/main/silent-typing",
+      "updated": "2026-12-11",
+      "checked": "2026-12-11",
+      "checks": "Original MIT 1.0.0: mock-API logic test passes; not phone-tested.",
+      "installUrl": "https://raw.githubusercontent.com/IRISHDEVELOPERDEV/discord-plus-catalog/main/silent-typing/",
+      "license": "MIT",
+      "category": "Privacy & Info",
+      "recommended": true
+    }
+  },
+  {
     "name": "SocialEmbedFixer",
     "description": "Rewrites X/Twitter and Instagram links to selectable embed-friendly services.",
     "authors": [

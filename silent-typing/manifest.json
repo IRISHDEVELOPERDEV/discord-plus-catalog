@@ -1,0 +1,15 @@
+{
+  "name": "Silent Typing",
+  "description": "Hides your typing indicator so other people never see \"…is typing\". Settings switch \"Hide typing indicator\" (on by default).",
+  "authors": [
+    {
+      "name": "Discord+ Personal Build"
+    }
+  ],
+  "main": "index.js",
+  "version": "1.0.0",
+  "hash": "dccce23d3a2dca15c304c2b430e1fa87de73d967330c4a722758b920fb823c94",
+  "vendetta": {
+    "icon": "ic_message_edit"
+  }
+}
